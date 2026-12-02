@@ -300,5 +300,14 @@
  "Provides [1] [Aluminum]",
  "Provides [1] [Uranium]",
  "Only available <in cities with a [Forge]>"]
+},
+{
+"name": "Drug Manufactory",
+"gold": 8,
+"food": 4,
+"hurryCostModifier": 35,
+"requiredNearbyImprovedResources": [
+ "Codeine", "Fentanyl", "Hydrocodone", "Hydromorphone", "Meperidine", "Morphine", "Oxycodone", "Tramadol"],
+"requiredTech": "Fertilizer",
 }
 ]
