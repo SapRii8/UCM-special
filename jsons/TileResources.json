@@ -1,0 +1,66 @@
+[
+{
+"name": "Codeine",
+"resourceType": "Luxury",
+"terrainsCanBeFoundOn": ["Grassland","Plains","Hill"],
+"happiness": 5,
+"improvement": "Farm",
+"improvementStats": {"happiness": 1}
+},
+{
+"name": "Fentanyl",
+"resourceType": "Luxury",
+"terrainsCanBeFoundOn": ["Grassland","Plains","Hill"],
+"happiness": 5,
+"improvement": "Farm",
+"improvementStats": {"happiness": 1}
+},
+{
+"name": "Hydrocodone",
+"resourceType": "Luxury",
+"terrainsCanBeFoundOn": ["Grassland","Plains","Hill"],
+"happiness": 5,
+"improvement": "Farm",
+"improvementStats": {"happiness": 1}
+},
+{
+"name": "Hydromorphone",
+"resourceType": "Luxury",
+"terrainsCanBeFoundOn": ["Grassland","Plains","Hill"],
+"happiness": 5,
+"improvement": "Farm",
+"improvementStats": {"happiness": 1}
+},
+{
+"name": "Meperidine",
+"resourceType": "Luxury",
+"terrainsCanBeFoundOn": ["Grassland","Plains","Hill"],
+"happiness": 5,
+"improvement": "Farm",
+"improvementStats": {"happiness": 1}
+},
+{
+"name": "Morphine",
+"resourceType": "Luxury",
+"terrainsCanBeFoundOn": ["Grassland","Plains","Hill"],
+"happiness": 5,
+"improvement": "Farm",
+"improvementStats": {"happiness": 1}
+},
+{
+"name": "Oxycodone",
+"resourceType": "Luxury",
+"terrainsCanBeFoundOn": ["Grassland","Plains","Hill"],
+"happiness": 5,
+"improvement": "Farm",
+"improvementStats": {"happiness": 1}
+},
+{
+"name": "Tramadol",
+"resourceType": "Luxury",
+"terrainsCanBeFoundOn": ["Grassland","Plains","Hill"],
+"happiness": 5,
+"improvement": "Farm",
+"improvementStats": {"happiness": 1}
+}
+]
