@@ -39,6 +39,30 @@
  "Destroyed when the city is captured"]
 },
 
+// Uniques NCT/NMT (nations civil/military technologies)
+
+{
+"name": "NCT America",
+"cost": 100,
+"hurryCostModifier": 100,
+"uniques": [
+ "[+1] Sight <for [{Military} {Land}] units>",
+ "[-50]% Gold cost of acquiring tiles [in all cities]",
+ "Only available <in cities with a [Palace Special]>",
+ "Destroyed when the city is captured"]
+},
+{
+"name": "NMT America",
+"cost": 100,
+"hurryCostModifier": 100,
+"uniques": [
+ "All newly-trained [Gunpowder] units [in all city] receive the [Drill I] promotion",
+ "All newly-trained [Bomber] units [in all city] receive the [Evasion] promotion",
+ "All newly-trained [Bomber] units [in all city] receive the [Siege I] promotion",
+ "Only available <in cities with a [Palace Special]>",
+ "Destroyed when the city is captured"]
+},
+
 // Uniques buildings
 	
 {
