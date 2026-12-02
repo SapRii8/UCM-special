@@ -10,7 +10,7 @@
 "faith": 1,
 "cost": 8,
 "uniques": [
- "[-8]% weight to this choice for AI decisions",
+ "[-80]% weight to this choice for AI decisions",
  "May buy [Cathedral] buildings for [200] [Gold] [in all non-occupied cities] <hidden from users>",
  "May buy [Monastery] buildings for [200] [Gold] [in all non-occupied cities] <hidden from users>",
  "May buy [Mosque] buildings for [200] [Gold] [in all non-occupied cities] <hidden from users>",
