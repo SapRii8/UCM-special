@@ -35,6 +35,9 @@
 "cost": 8,
 "maintenance": 1,
 "uniques": [
+ "All newly-trained [Great Admiral] units [in all cities] receive the [Ideology] promotion",
+ "All newly-trained [Great General] units [in all cities] receive the [Ideology] promotion",
+ "All newly-trained [Khan] units [in all cities] receive the [Ideology] promotion",
  "Only available <in cities with a [Palace Special]>",
  "Destroyed when the city is captured"]
 },
@@ -56,6 +59,9 @@
 "cost": 100,
 "hurryCostModifier": 100,
 "uniques": [
+ "All newly-trained [Gunpowder] units [in all cities] receive the [Drill I] promotion",
+ "All newly-trained [Bomber] units [in all cities] receive the [Evasion] promotion",
+ "All newly-trained [Bomber] units [in all cities] receive the [Siege I] promotion",
  "Only available <in cities with a [Palace Special]>",
  "Destroyed when the city is captured"]
 },
