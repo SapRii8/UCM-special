@@ -1,5 +1,11 @@
 [
 {
+"name": "Ideology",
+"uniques": [
+ "Prevents spreading of religion to the city it is next to"],
+"unitTypes": ["Great Admiral","Great General","Khan"]
+},
+{
 "name": "FlyHover",
 "uniques": [
  "Can pass through impassable tiles",
