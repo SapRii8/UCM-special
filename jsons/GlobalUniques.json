@@ -1,8 +1,11 @@
 {
 "name": "Special PE",
 "uniques": [
- "[+150]% Golden Age length",
+ "[+0]% Golden Age length",
  "Empire enters golden age <before turn number [1]>",
+ "All newly-trained [Gunpowder] units [in all cities] receive the [Drill I] promotion <upon constructing [NMT America]>",
+ "All newly-trained [Bomber] units [in all cities] receive the [Evasion] promotion <upon constructing [NMT America]>",
+ "All newly-trained [Bomber] units [in all cities] receive the [Siege I] promotion <upon constructing [NMT America]>",
  "[1] Unit Supply <for every [[Missile] Units]>",
  "[Helicopter] units gain the [FlyHover] promotion"]
 }
