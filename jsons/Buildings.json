@@ -154,7 +154,7 @@
 "uniques": [
  "[+1] Movement <for [Embarked] units>",
  "[1] Movement point cost to disembark <for [All] units>",
- "No movement cost to pillage <for [Melee] units>"],
+ "No movement cost to pillage <for [Melee] units>",
  "All newly-trained [Sword] units [in all cities] receive the [Amphibious] promotion",
  "All newly-trained [Gunpowder] units [in all cities] receive the [Amphibious] promotion",
  "All newly-trained [Gunpowder] units [in all cities] receive the [[Norwegian Ski Infantry] ability] promotion",
@@ -176,7 +176,7 @@
 "hurryCostModifier": 100,
 "uniques": [
  "[+2] Movement <for [Water] units>",
- "Gain an extra spy <upon entering the [Renaissance era]>"],
+ "Gain an extra spy <upon entering the [Renaissance era]>",
  "All newly-trained [Archery] units [in all cities] receive the [Extended Range] promotion",
  "All newly-trained [Ranged Gunpowder] units [in all cities] receive the [Extended Range] promotion",
  "Only available <in cities with a [Palace Special]>",
