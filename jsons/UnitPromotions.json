@@ -1,9 +1,9 @@
 [
 {
-"name": "Ideology",
-"uniques": [
- "Prevents spreading of religion to the city it is next to"],
-"unitTypes": ["Khan"]
+//"name": "Ideology",
+//"uniques": [
+// "Prevents spreading of religion to the city it is next to"],
+//"unitTypes": [""]
 },
 {
 "name": "FlyHover",
