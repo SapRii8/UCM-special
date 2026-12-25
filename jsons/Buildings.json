@@ -65,6 +65,35 @@
  "Only available <in cities with a [Palace Special]>",
  "Destroyed when the city is captured"]
 },
+{
+"name": "NCT Arabia",
+"cost": 100,
+"hurryCostModifier": 100,
+"uniques": [
+ "[+1 Gold] from each Trade Route",
+ "[+100]% [Oil] resource production",
+ "Only available <in cities with a [Palace Special]>",
+ "Destroyed when the city is captured"]
+},
+{
+"name": "NCT Austria",
+"cost": 100,
+"hurryCostModifier": 100,
+"uniques": [
+ "Can spend Gold to annex or puppet a City-State that has been your Ally for [10] turns",
+ "Only available <in cities with a [Palace Special]>",
+ "Destroyed when the city is captured"]
+},
+{
+"name": "NMT Austria",
+"cost": 100,
+"hurryCostModifier": 100,
+"uniques": [
+ "All newly-trained [Mounted] units [in all cities] receive the [Hussar ability] promotion",
+// "All newly-trained [Armored] units [in all cities] receive the [Hussar ability] promotion",
+ "Only available <in cities with a [Palace Special]>",
+ "Destroyed when the city is captured"]
+},
 
 // Uniques buildings
 	
