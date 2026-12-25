@@ -89,8 +89,8 @@
 "cost": 100,
 "hurryCostModifier": 100,
 "uniques": [
- "All newly-trained [Mounted] units [in all cities] receive the [Hussar ability] promotion",
-// "All newly-trained [Armored] units [in all cities] receive the [Hussar ability] promotion",
+ "All newly-trained [Mounted] units [in all cities] receive the [[Hussar] ability] promotion",
+// "All newly-trained [Armored] units [in all cities] receive the [[Hussar] ability] promotion",
  "Only available <in cities with a [Palace Special]>",
  "Destroyed when the city is captured"]
 },
